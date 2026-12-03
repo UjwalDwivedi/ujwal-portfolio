@@ -1,25 +1,113 @@
 # Ujwal Dwivedi — Portfolio
 
-A responsive, single-page personal portfolio built with plain HTML, CSS, and JavaScript.
+### Building systems that think and work.
 
-## Run locally
-Open `index.html` in a browser, or run a local server from this folder:
+A personal portfolio showcasing my projects, technical interests, and journey as a builder.
+
+🌐 **Live Portfolio:** [ujwal-portfolio-alpha.vercel.app](https://ujwal-portfolio-alpha.vercel.app/)
+
+---
+
+## About Me
+
+Hi, I'm **Ujwal Dwivedi**, an undergraduate student pursuing **Bioscience and Bioengineering at the Indian Institute of Technology Jodhpur (IIT Jodhpur).**
+
+I'm curious about the intersection of technology, intelligent systems, and real-world problem solving.
+
+Beyond my academic curriculum, I enjoy exploring:
+
+- Artificial Intelligence and Machine Learning
+- Agentic AI and autonomous systems
+- Software development and system architecture
+- Deep Learning and Transformers
+- Low-level programming and algorithms
+
+I enjoy taking ideas from a blank page to something useful — understanding the problem, designing the system, and building it end to end.
+
+---
+
+## Featured Projects
+
+### 01. InfraMind
+**Autonomous Incident Response & Remediation Pipeline**
+
+An autonomous Kubernetes incident-response system that detects anomalies, investigates root causes, and orchestrates remediation with human-approved rollbacks.
+
+**Technologies:** Kubernetes, LangGraph, Qdrant, Prometheus, Loki, FastAPI, NetworkX.
+
+[Explore Repository](https://github.com/devlup-labs/InfraMind)
+
+### 02. ArchGuard
+**AI-Powered PR Risk Analyzer & Rollback Engine**
+
+An AI-powered code-safety pipeline that analyzes GitHub Pull Requests, identifies architectural risks, and helps coordinate programmatic rollbacks.
+
+**Technologies:** Python, FastAPI, LangGraph, Pinecone, React, AST.
+
+[Explore Repository](https://github.com/b25cs1060-cmyk/ArchGuard_Hackathon)
+
+### 03. Counsel.AI
+**AI-Driven Student Advisory Platform**
+
+A personalized student guidance platform designed to help students make informed college and academic decisions through conversational AI and intelligent retrieval.
+
+**Technologies:** LangChain, MCP, Pinecone, Django, React, RAG.
+
+[Explore Repository](https://github.com/HerilMistry/Counsel.ai/tree/nightmonk)
+
+### 04. A-Mazing
+**Real-Time Pathfinding Visualizer**
+
+A maze-generation and pathfinding visualizer featuring multiple maze-generation algorithms and pathfinding techniques, with side-by-side solver benchmarking.
+
+**Technologies:** C, Raylib, POSIX Threads, A*, BFS, DFS, Dijkstra.
+
+[Explore Repository](https://github.com/bearcut/A-mazing)
+
+---
+
+## Technical Toolkit
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, C, JavaScript |
+| AI / ML | Machine Learning, Deep Learning, Transformers |
+| Agentic AI | LangChain, LangGraph, RAG, MCP |
+| Data & Retrieval | Pinecone, Qdrant, Vector Search |
+| Backend & DevOps | FastAPI, Django, REST APIs, Docker, Kubernetes |
+| Monitoring | Prometheus, Loki |
+| Frontend | React, HTML, CSS |
+| Systems | Data Structures, Multithreading, Memory Management, Raylib |
+
+---
+
+## Website Features
+
+- Minimal, modern dark-themed interface.
+- Animated technical visualization.
+- Responsive layouts.
+- Dedicated project showcase.
+- Interactive navigation and animations.
+- Downloadable resume.
+- GitHub contribution activity.
+- Direct contact and social links.
+
+---
+
+## Built With
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- HTML Canvas API
+- Google Fonts
+- Vercel
+
+---
+
+## Run Locally
+
+Clone the repository:
 
 ```bash
-python3 -m http.server 8000
-```
-
-Then visit http://localhost:8000.
-
-## Deploy to Vercel
-1. Create a new GitHub repository and upload the contents of this folder.
-2. In Vercel, choose **Add New → Project** and import that repository.
-3. Keep Framework Preset as **Other**. No build command is required; the project is static.
-4. Set the output directory to `.` if Vercel asks.
-5. Deploy. `vercel.json` enables clean URLs.
-
-## Personalization notes
-- The GitHub contribution image is loaded from `ghchart.rshah.org` for `UjwalDwivedi`.
-- The chart is third-party and may occasionally fail; the page includes a fallback message and a link to GitHub.
-- The Counsel.AI and A-Mazing visuals are custom illustrative SVGs, not screenshots of the actual apps.
-- Update project descriptions, social links, or assets directly in `index.html` and `assets/`.
+git clone https://github.com/UjwalDwivedi/ujwal-portfolio.git
