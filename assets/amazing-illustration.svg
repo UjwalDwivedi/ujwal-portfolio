@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+<rect width="900" height="520" rx="26" fill="#0c1b2d"/>
+<g stroke="#24415c" stroke-width="1" opacity=".55"><path d="M50 60H850M50 120H850M50 180H850M50 240H850M50 300H850M50 360H850M50 420H850M110 35V485M170 35V485M230 35V485M290 35V485M350 35V485M410 35V485M470 35V485M530 35V485M590 35V485M650 35V485M710 35V485M770 35V485"/></g>
+<text x="70" y="62" fill="#9db6c9" font-family="monospace" font-size="16">A-MAZING / PATHFINDING LAB</text>
+<g transform="translate(150 100)">
+<rect width="600" height="310" rx="10" fill="#102238" stroke="#31516d"/>
+<g fill="#28445d">
+<path d="M0 0h600v30H0zM0 60h120v30H0zM180 60h60v30h-60zM300 60h120v30H300zM480 60h120v30h-120zM0 120h60v30H0zM120 120h120v30H120zM300 120h60v30h-60zM420 120h180v30H420zM0 180h180v30H0zM240 180h60v30h-60zM360 180h120v30H360zM540 180h60v30h-60zM0 240h60v30H0zM120 240h120v30H120zM300 240h120v30H300zM480 240h120v30h-120zM0 280h600v30H0z"/></g>
+<path d="M30 45L90 45L90 105L270 105L270 165L330 165L330 225L510 225L510 255L570 255" fill="none" stroke="#21b9c5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#e6f1f6"><circle cx="30" cy="45" r="10"/><circle cx="570" cy="255" r="10"/></g>
+<g fill="#1d70e8"><circle cx="90" cy="45" r="5"/><circle cx="90" cy="105" r="5"/><circle cx="270" cy="105" r="5"/><circle cx="270" cy="165" r="5"/><circle cx="330" cy="165" r="5"/><circle cx="330" cy="225" r="5"/><circle cx="510" cy="225" r="5"/></g>
+</g>
+<text x="70" y="460" fill="#5d7b94" font-family="monospace" font-size="13">GENERATE • SEARCH • COMPARE</text>
+</svg>
