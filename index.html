@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1725">
+  <meta name="description" content="Ujwal Dwivedi — engineering student at IIT Jodhpur building AI systems, software, and useful products.">
+  <title>Ujwal Dwivedi — Engineer & Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=2">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Ujwal Dwivedi home">UD<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#work">Projects</a><a href="#stack">Stack</a><a href="#journey">Journey</a><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR COLLABORATION <span class="eyebrow-line"></span> HYDERABAD, INDIA</p>
+        <h1>Building systems<br>that <span class="serif-accent">think</span><br>and <span class="outline-word">work.</span></h1>
+        <p class="hero-intro">I'm <strong>Ujwal Dwivedi</strong> — an engineering student at IIT Jodhpur exploring the intersection of AI, software engineering, and systems thinking.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="button button-resume" href="assets/Ujwal-Dwivedi-Resume.pdf" download="Ujwal-Dwivedi-Resume.pdf" aria-label="Download Ujwal Dwivedi's resume">Download resume <span>↓</span></a>
+          <a class="text-link" href="mailto:ujwaldwivedi172@gmail.com">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>01 / 04</span><span>AI SYSTEMS · SOFTWARE · BUILDING</span></div>
+      </div>
+      <div class="hero-art" aria-label="Animated network of connected nodes">
+        <div class="art-topline"><span>LIVE SYSTEM / 001</span><span class="art-live"><i></i> RUNNING</span></div>
+        <canvas id="network-canvas"></canvas>
+        <div class="art-caption"><span>FROM SIGNAL TO SYSTEM</span><span>FIG. 01 — THINKING IN SYSTEMS</span></div>
+        <div class="orbit-label label-a">AGENTIC AI</div><div class="orbit-label label-b">SYSTEMS</div><div class="orbit-label label-c">ML / DL</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="intro section-shell" id="about">
+      <div class="section-heading"><span class="section-index">01 — PROFILE</span><span class="section-rule"></span><span class="section-note">A little about me</span></div>
+      <div class="intro-grid">
+        <h2>Curiosity is the<br><em>starting point.</em></h2>
+        <div class="intro-body">
+          <p class="lead">I enjoy taking ideas from a blank page to something useful — understanding the problem, designing the system, and building it end to end.</p>
+          <p>I'm an engineering student at <strong>Indian Institute of Technology Jodhpur</strong> with a strong interest in software development and AI/ML. My interests span low-level systems programming, full-stack development, classical machine learning, deep learning, and transformer architectures.</p>
+          <p>Outside tech, you'll find me playing table tennis or exploring new places. I'm always happy to exchange ideas, learn from others, and explore opportunities to build meaningful things.</p>
+          <div class="interest-tags"><span>AI / ML</span><span>Transformers</span><span>Systems</span><span>Full-stack</span><span>Table tennis</span><span>Travel</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-shell" id="work">
+      <div class="section-heading"><span class="section-index">02 — SELECTED WORK</span><span class="section-rule"></span><span class="section-note">Things I've built</span></div>
+      <div class="projects-intro"><h2>Ideas into<br><em>working systems.</em></h2><p>A selection of projects across agentic AI, developer tooling, personalized guidance, and systems programming.</p></div>
+
+      <article class="project-card project-featured">
+        <div class="project-visual visual-infra"><img src="assets/inframind-logo.webp" alt="InfraMind project logo"><span class="visual-index">PROJECT / 01</span></div>
+        <div class="project-content">
+          <div class="project-topline"><span>AI INFRASTRUCTURE · DEVOPS</span><span>2026</span></div>
+          <h3>Infra<span>Mind</span></h3>
+          <p class="project-subtitle">Autonomous Incident Response &amp; Remediation Pipeline</p>
+          <p>An autonomous Kubernetes incident-response pipeline that detects anomalies, diagnoses root causes from structured evidence, and orchestrates remediation with human-approved rollbacks for a live ML inference service.</p>
+          <ul class="feature-list">
+            <li>Parallel Metrics, Logs, and Kubernetes observation agents using Prometheus and kubectl, with semantic log retrieval through Qdrant.</li>
+            <li>A typed NetworkX evidence graph connects infrastructure signals through causation, change, correlation, and precedence relationships.</li>
+            <li>An adversarial verifier challenges diagnoses before a LangGraph remediation loop runs stabilization checks and bounded retries.</li>
+            <li>Human approval for rollbacks and plain-English incident reports; validated on a live Kubernetes cluster with a FastAPI + DistilBERT service under injected faults.</li>
+          </ul>
+          <div class="tech-tags"><span>Kubernetes</span><span>LangGraph</span><span>Qdrant</span><span>Prometheus</span><span>Loki</span><span>FastAPI</span><span>NetworkX</span></div>
+          <a class="project-link" href="https://github.com/devlup-labs/InfraMind" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project-card project-reverse">
+        <div class="project-visual visual-arch"><img src="assets/archguard-logo.webp" alt="ArchGuard project logo"><span class="visual-index">PROJECT / 02</span></div>
+        <div class="project-content">
+          <div class="project-topline"><span>AI DEVELOPER TOOLING · CODE SAFETY</span><span>2026</span></div>
+          <h3>ArchGuard</h3>
+          <p class="project-subtitle">AI-Powered PR Risk Analyzer &amp; Rollback Engine</p>
+          <p>A cognitive code-safety pipeline using Retrieval-Augmented Generation to analyze GitHub Pull Requests for architectural anti-patterns and coordinate programmatic rollbacks that help protect production environments.</p>
+          <ul class="feature-list">
+            <li>AST-based static analysis detects structural code vulnerabilities and missing safeguards.</li>
+            <li>A Pinecone-backed RAG pipeline cross-references code changes against historical DevOps incident reports.</li>
+            <li>LangGraph and FastAPI orchestrate a human-in-the-loop workflow to calculate architectural blast radius.</li>
+            <li>GitHub REST API tree replacement enables programmatic rollbacks; a React dashboard visualizes PR risk, AI diagnostics, and deployment status.</li>
+          </ul>
+          <div class="tech-tags"><span>Python</span><span>FastAPI</span><span>LangGraph</span><span>Pinecone</span><span>React</span><span>AST</span></div>
+          <a class="project-link" href="https://github.com/b25cs1060-cmyk/ArchGuard_Hackathon" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-visual visual-counsel"><img src="assets/counsel-illustration.svg" alt="Illustration of the Counsel.AI student recommendation interface"><span class="visual-index">PROJECT / 03</span></div>
+        <div class="project-content">
+          <div class="project-topline"><span>AGENTIC AI · EDUCATION</span><span>2026</span></div>
+          <h3>Counsel<span>.AI</span></h3>
+          <p class="project-subtitle">AI-Driven Student Advisory Platform</p>
+          <p>A conversational guidance platform designed to move beyond static cutoff tools and help students make data-grounded, personalized college and branch decisions.</p>
+          <ul class="feature-list">
+            <li>LangChain agentic reasoning with confidence scoring and citation-aware counseling based on student aptitude and aspirations.</li>
+            <li>MCP servers expose course content, institutional metrics, and verified alumni data for context-rich retrieval.</li>
+            <li>Pinecone semantic search maps student interest profiles to curricula and industry outcomes.</li>
+            <li>An adaptive user model tracks research-versus-industry preference and analytical inclination; secure Django REST APIs connect the AI layer to React.</li>
+          </ul>
+          <div class="tech-tags"><span>LangChain</span><span>MCP</span><span>Pinecone</span><span>Django</span><span>React</span><span>RAG</span></div>
+          <a class="project-link" href="https://github.com/HerilMistry/Counsel.ai/tree/nightmonk" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project-card project-reverse">
+        <div class="project-visual visual-maze"><img src="assets/amazing-illustration.svg" alt="Illustrative maze and pathfinding route"><span class="visual-index">PROJECT / 04</span></div>
+        <div class="project-content">
+          <div class="project-topline"><span>SYSTEMS PROGRAMMING · ALGORITHMS</span><span>2026</span></div>
+          <h3>A-Mazing</h3>
+          <p class="project-subtitle">Pathfinding Visualizer</p>
+          <p>A real-time maze-generation and pathfinding visualizer built in C and Raylib, with a responsive GUI and side-by-side solver benchmarking.</p>
+          <ul class="feature-list">
+            <li>Procedural maze generators: Depth-First Search, Binary Tree, and Sidewinder; solvers: A*, BFS, DFS, and Dijkstra.</li>
+            <li>Custom min-heaps, queues, and stacks support efficient graph traversal, including O(N log N) A* and Dijkstra implementations.</li>
+            <li>Detached POSIX threads keep solver execution separate from the render loop; mutex-protected grid access prevents race conditions.</li>
+            <li>Resizable interface, live speed controls, dynamic cell sizing, and benchmarking across all four solvers.</li>
+          </ul>
+          <div class="tech-tags"><span>C</span><span>Raylib</span><span>POSIX Threads</span><span>A*</span><span>BFS</span><span>Dijkstra</span><span>Mutexes</span></div>
+          <a class="project-link" href="https://github.com/bearcut/A-mazing" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="stack section-shell" id="stack">
+      <div class="section-heading"><span class="section-index">03 — TOOLKIT</span><span class="section-rule"></span><span class="section-note">Technologies &amp; interests</span></div>
+      <div class="stack-header"><h2>The tools I use<br><em>to make things real.</em></h2><p>A growing toolkit shaped by building projects, experimenting, and learning how software works under the hood.</p></div>
+      <div class="stack-grid">
+        <div class="stack-group"><span class="stack-number">01</span><h3>Languages</h3><div class="stack-items"><span>Python</span><span>C</span><span>JavaScript</span></div></div>
+        <div class="stack-group"><span class="stack-number">02</span><h3>AI / ML</h3><div class="stack-items"><span>Agentic AI</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>MCP</span><span>Machine Learning</span><span>MLflow</span><span>Transformers</span></div></div>
+        <div class="stack-group"><span class="stack-number">03</span><h3>Data &amp; Retrieval</h3><div class="stack-items"><span>Pinecone</span><span>Qdrant</span><span>Vector Search</span></div></div>
+        <div class="stack-group"><span class="stack-number">04</span><h3>Backend &amp; DevOps</h3><div class="stack-items"><span>FastAPI</span><span>Django</span><span>REST APIs</span><span>Docker</span><span>Kubernetes</span><span>Prometheus</span><span>Loki</span><span>Git</span></div></div>
+        <div class="stack-group"><span class="stack-number">05</span><h3>Frontend</h3><div class="stack-items"><span>React</span><span>HTML</span><span>CSS</span></div></div>
+        <div class="stack-group"><span class="stack-number">06</span><h3>Systems &amp; CS</h3><div class="stack-items"><span>Data Structures</span><span>Multithreading</span><span>Memory Management</span><span>Raylib</span><span>System Architecture</span></div></div>
+      </div>
+    </section>
+
+    <section class="github-section section-shell" id="activity">
+      <div class="section-heading"><span class="section-index">04 — OPEN SOURCE</span><span class="section-rule"></span><span class="section-note">Building in public</span></div>
+      <div class="github-head"><div><h2>Consistency, one<br><em>commit at a time.</em></h2><p>My GitHub contribution activity, updated from my public profile.</p></div><a class="button button-outline" href="https://github.com/UjwalDwivedi" target="_blank" rel="noreferrer">Visit GitHub <span>↗</span></a></div>
+      <div class="contribution-panel">
+        <div class="contribution-top"><div><span class="panel-label">CONTRIBUTION HISTORY</span><strong>UjwalDwivedi</strong></div><span class="live-badge"><i></i> PUBLIC PROFILE</span></div>
+        <div class="contribution-image-wrap"><img id="contribution-chart" src="https://ghchart.rshah.org/1769e8/UjwalDwivedi" alt="GitHub contribution calendar for UjwalDwivedi" loading="lazy"><p id="chart-fallback" hidden>Contribution chart couldn't load right now. Open the GitHub profile to view the latest activity.</p></div>
+        <div class="contribution-bottom"><span>LESS <i class="level l0"></i><i class="level l1"></i><i class="level l2"></i><i class="level l3"></i><i class="level l4"></i> MORE</span><a href="https://github.com/UjwalDwivedi?tab=overview&from=2026-01-01&to=2026-12-31" target="_blank" rel="noreferrer">VIEW CONTRIBUTIONS ↗</a></div>
+      </div>
+      <p class="small-note">The calendar is served by a public third-party chart endpoint and may occasionally be unavailable or delayed. GitHub remains the source of truth.</p>
+    </section>
+
+    <section class="journey section-shell" id="journey">
+      <div class="section-heading"><span class="section-index">05 — JOURNEY</span><span class="section-rule"></span><span class="section-note">Experience &amp; leadership</span></div>
+      <div class="journey-grid">
+        <div><h2>Learning by<br><em>doing the work.</em></h2><p class="journey-blurb">Collaborating with teams, taking ownership, and learning through projects and communities.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-date">2026</span><div><h3>Project Contributor — SOC'26</h3><p class="timeline-org">Devlup Labs · IIT Jodhpur</p><p>Built agentic AI systems spanning RAG, vector databases, and LangChain/LangGraph orchestration, containerized with Docker and deployed on Kubernetes. Tracked experiments and model behavior with MLflow while delivering InfraMind, ArchGuard, and Counsel.AI.</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">2026</span><div><h3>Project Contributor — Warp'26</h3><p class="timeline-org">RAID · AI Society, IIT Jodhpur</p><p>Contributed to a machine learning project as part of the Warp'26 program.</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">LEADERSHIP</span><div><h3>Secretary</h3><p class="timeline-org">Table Tennis Society · IIT Jodhpur</p><p>Serving the campus table tennis community and supporting society activities.</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">LEADERSHIP</span><div><h3>Assistant Head — Marketing</h3><p class="timeline-org">Varchas · IIT Jodhpur Sports Fest</p><p>Contributing to marketing and outreach for the institute's sports fest.</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">2025—29</span><div><h3>B.Tech</h3><p class="timeline-org">Indian Institute of Technology Jodhpur</p><p>Exploring computer science, AI/ML, and engineering through coursework and hands-on projects.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-shell" id="contact">
+      <div class="section-heading"><span class="section-index">06 — CONTACT</span><span class="section-rule"></span><span class="section-note">The next idea starts here</span></div>
+      <p class="contact-kicker">HAVE A PROJECT, IDEA, OR JUST WANT TO CONNECT?</p>
+      <h2>Let's build<br><em>something useful.</em></h2>
+      <a class="contact-email" href="mailto:ujwaldwivedi172@gmail.com">ujwaldwivedi172@gmail.com <span>↗</span></a>
+      <div class="contact-bottom"><div class="social-links"><a href="https://github.com/UjwalDwivedi" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/ujwal-dwivedi-216ba139a/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="mailto:ujwaldwivedi172@gmail.com">Email ↗</a></div><span>HYDERABAD, INDIA · IST</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark" href="#home">UD<span>.</span></a><span>DESIGNED &amp; BUILT WITH CURIOSITY.</span><span>© <span id="year"></span> UJWAL DWIVEDI</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="/main.js?v=2"></script>
+</body>
+</html>
