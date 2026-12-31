@@ -61,7 +61,7 @@
       <div class="projects-intro"><h2>Ideas into<br><em>working systems.</em></h2><p>A selection of projects across agentic AI, developer tooling, personalized guidance, and systems programming.</p></div>
 
       <article class="project-card project-featured">
-        <div class="project-visual visual-infra"><img src="assets/inframind-logo.webp" alt="InfraMind project logo"><span class="visual-index">PROJECT / 01</span></div>
+        <div class="project-visual visual-infra"><img src="assets/inframind-logo.webp" alt="InfraMind project logo"><span class="visual-index">PROJECT / 02</span></div>
         <div class="project-content">
           <div class="project-topline"><span>AI INFRASTRUCTURE · DEVOPS</span><span>2026</span></div>
           <h3>Infra<span>Mind</span></h3>
@@ -79,7 +79,7 @@
       </article>
 
       <article class="project-card project-reverse">
-        <div class="project-visual visual-arch"><img src="assets/archguard-logo.webp" alt="ArchGuard project logo"><span class="visual-index">PROJECT / 02</span></div>
+        <div class="project-visual visual-arch"><img src="assets/archguard-logo.webp" alt="ArchGuard project logo"><span class="visual-index">PROJECT / 03</span></div>
         <div class="project-content">
           <div class="project-topline"><span>AI DEVELOPER TOOLING · CODE SAFETY</span><span>2026</span></div>
           <h3>ArchGuard</h3>
@@ -97,7 +97,7 @@
       </article>
 
       <article class="project-card">
-        <div class="project-visual visual-counsel"><img src="assets/counsel-illustration.svg" alt="Illustration of the Counsel.AI student recommendation interface"><span class="visual-index">PROJECT / 03</span></div>
+        <div class="project-visual visual-counsel"><img src="assets/counsel-illustration.svg" alt="Illustration of the Counsel.AI student recommendation interface"><span class="visual-index">PROJECT / 04</span></div>
         <div class="project-content">
           <div class="project-topline"><span>AGENTIC AI · EDUCATION</span><span>2026</span></div>
           <h3>Counsel<span>.AI</span></h3>
@@ -115,7 +115,7 @@
       </article>
 
       <article class="project-card project-reverse">
-        <div class="project-visual visual-maze"><img src="assets/amazing-illustration.svg" alt="Illustrative maze and pathfinding route"><span class="visual-index">PROJECT / 04</span></div>
+        <div class="project-visual visual-maze"><img src="assets/amazing-illustration.svg" alt="Illustrative maze and pathfinding route"><span class="visual-index">PROJECT / 05</span></div>
         <div class="project-content">
           <div class="project-topline"><span>SYSTEMS PROGRAMMING · ALGORITHMS</span><span>2026</span></div>
           <h3>A-Mazing</h3>
@@ -129,6 +129,24 @@
           </ul>
           <div class="tech-tags"><span>C</span><span>Raylib</span><span>POSIX Threads</span><span>A*</span><span>BFS</span><span>Dijkstra</span><span>Mutexes</span></div>
           <a class="project-link" href="https://github.com/bearcut/A-mazing" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-visual visual-cropwater"><img src="assets/cropwater-logo.png" alt="CropWater project logo"><span class="visual-index">PROJECT / 01</span></div>
+        <div class="project-content">
+          <div class="project-topline"><span>GEOSPATIAL ML · REMOTE SENSING</span><span>2026</span></div>
+          <h3>Crop<span>Water</span></h3>
+          <p class="project-subtitle">Crop, Stress &amp; Irrigation Intelligence from Space</p>
+          <p>An end-to-end geospatial ML and full-stack analytics platform that maps crops across northern and eastern India from Sentinel-1 radar and Sentinel-2 optical time series, tracks field-level growth stages, estimates 8-day water demand with an FAO-56 water balance, and serves results through a read-only FastAPI backend and React map app.</p>
+          <ul class="feature-list">
+            <li>Built a 6,044-field &times; 25-window &times; 17-channel satellite and weather cube (AgriFieldNet, Sentinel-1/2, CHIRPS, ERA5-Land) using Google Earth Engine with frozen 10 km spatial block splits (SHA-256 verified) and one-time scored test sets.</li>
+            <li>Trained a 3-network ensemble (TempCNN, modality-dropout TempCNN, optical/radar fusion) alongside XGBoost, Random Forest, and masked LSTM baselines—losing only ~0.06 macro-F1 under radar-only fallback vs. 0.34 without modality dropout.</li>
+            <li>Derived FAO-56 growth calendars from per-field NDVI curves (cross-checked against Sentinel-1 VH radar timing) and simulated 8-day root-zone depletion and irrigation advisories (cross-checked against ERA5 soil moisture and MODIS ET).</li>
+            <li>Shipped a Dockerized read-only FastAPI service and React + TanStack Start map explorer that surfaces uncertainty transparently (&lt;0.7 confidence flags, calibration error, and unvalidated indices), backed by 88 passing Python tests.</li>
+          </ul>
+          <div class="tech-tags"><span>Python</span><span>PyTorch</span><span>Earth Engine</span><span>FastAPI</span><span>React</span><span>Docker</span><span>XGBoost</span></div>
+          <a class="project-link" href="https://github.com/UjwalDwivedi/cropwater" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a>
         </div>
       </article>
     </section>

@@ -64,6 +64,15 @@ A maze-generation and pathfinding visualizer featuring multiple maze-generation 
 
 [Explore Repository](https://github.com/bearcut/A-mazing)
 
+### 05. CropWater
+**Crop, Stress & Irrigation Intelligence from Space**
+
+An end-to-end geospatial ML and full-stack analytics platform that maps crops from Sentinel-1 radar and Sentinel-2 optical time series, tracks field-level growth stages, estimates 8-day water demand with an FAO-56 water balance, and serves results through a read-only FastAPI backend and React map app.
+
+**Technologies:** Python, PyTorch, Google Earth Engine, FastAPI, React, Docker, XGBoost.
+
+[Explore Repository](https://github.com/UjwalDwivedi/cropwater)
+
 ---
 
 ## Technical Toolkit
