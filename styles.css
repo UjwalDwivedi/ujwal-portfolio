@@ -142,7 +142,7 @@ Structure: sections follow the portfolio journey — profile, work, toolkit, act
     width: 100%;
     height: 190px;
     object-fit: cover;
-    object-position: center 35%;
+    object-position: center 25%;
 }
 
 .hero-portrait figcaption {
